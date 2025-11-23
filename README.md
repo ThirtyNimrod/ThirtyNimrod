@@ -6,8 +6,8 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&random=false&width=500&lines=Data+Engineering+%26+AI+Analyst;Generative+AI+Enthusiast;Testing+Automation+Expert;Full-Stack+Developer" alt="Typing SVG" />
 </p>
 
-**🏢 Data Engineering, Management & Governance Analyst at Accenture**  
-**📍 Gwalior, India | 🎯 Specializing in AI-Powered Solutions**
+**🏢 Data Engineering, Management & Governance Senior Analyst at Accenture**  
+**📍 Gurugram, Haryana, India | 🎯 Specializing in AI-Powered Solutions**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-thirtynimrod.github.io-blue?style=for-the-badge&logo=github-pages)](https://thirtynimrod.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-iamdivyapratap-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/iamdivyapratap/)
@@ -22,9 +22,9 @@
 ```python
 class DivyaPratap:
     def __init__(self):
-        self.role = "Data Engineering, Management & Governance Analyst"
+        self.role = "Data Engineering, Management & Governance Senior Analyst"
         self.company = "Accenture"
-        self.location = "Gwalior, India"
+        self.location = "Gurugram, Haryana, India"
         self.specialties = [
             "AI Agent Development",
             "Testing Automation", 
@@ -54,22 +54,53 @@ My journey involves pushing the boundaries of **generative AI technologies**, de
 
 <div align="center">
 
+### 💻 Skills Visualization
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,java,js,nodejs,ts,html,css,react" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postgres,mysql,mongodb,redis" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=aws,azure,gcp,linux,bash,powershell,selenium,postman" />
+  </a>
+</p>
+
+---
+
 ### Languages & Core Technologies
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
 ### AI/ML & Generative AI
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+
+### Cloud & Infrastructure
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ### Data Governance & Tools
 ![Collibra](https://img.shields.io/badge/Collibra-0066CC?style=for-the-badge&logo=collibra&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 </div>
 
